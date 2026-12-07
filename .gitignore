@@ -10,10 +10,14 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 .ipynb_checkpoints/
+tempCodeRunnerFile.py
+
+# Secrets (Hugging Face tokens etc.)
+.env
+*.token
 
 # Files I don't want to track
 src/
-log/
 logs/
 hf_gpt2.py
 hg_gpt2.py
@@ -24,6 +28,14 @@ hellaswag/
 The Complete GOT.txt
 *.bin
 *.npy
+
+# Training outputs (the whole log/ folder: latest.pt, catGPT/, log.txt)
+log/
+catGPT/
+catGPT-hf/
+train_out.txt
+nohup.out
+*.tmp
 
 # Model checkpoints and logs
 *.pt
