@@ -228,4 +228,4 @@ hf download davidputra6000cc/Cat_GPT2 --local-dir Cat_GPT2
 - Zellers et al., **[HellaSwag: Can a Machine Really Finish Your Sentence?](https://arxiv.org/abs/1905.07830)** (2019)
 - Andrej Karpathy, **[Let's reproduce GPT-2 (124M)](https://www.youtube.com/watch?v=l8pRSuU81PU)**, the video this project follows
 - **[FineWeb-Edu dataset](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu)** (Hugging Face)
-- OpenAI GPT-2 pretrained weights 
+- OpenAI GPT-2 pretrained weights (used for validation and as a baseline)
